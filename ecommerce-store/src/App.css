@@ -1,0 +1,58 @@
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  padding: 30px;
+}
+
+.products div {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.products img {
+  height: 150px;
+  width: 100%;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.products h3 {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.products p {
+  color: green;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.products button {
+  background-color: #222;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.products button:hover {
+  background-color: #555;
+}
+
+@media (max-width: 768px) {
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .products {
+    grid-template-columns: 1fr;
+  }
+}
